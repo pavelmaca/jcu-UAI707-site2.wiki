@@ -1,3 +1,4 @@
+```
 S2(config)#int range f0/19-24
 S2(config-if-range)#switchport mode trunk // mezi switchy
 
@@ -34,3 +35,4 @@ Group  Port-channel  Protocol    Ports
 1      Po1(SU)         LACP      Fa0/23(P)   Fa0/24(P)
 2      Po2(SU)         LACP      Fa0/21(P)   Fa0/22(P)
 3      Po3(SU)         LACP      Fa0/19(P)   Fa0/20(P)
+```
