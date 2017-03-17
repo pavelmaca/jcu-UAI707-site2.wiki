@@ -1,3 +1,4 @@
+```
 S2#clock set ?
   hh:mm:ss  Current Time
 
@@ -126,3 +127,4 @@ Success rate is 100 percent (5/5), round-trip min/avg/max = 1/5/9 ms
 // zachytávání pingů na syslogu
 S2(config)#logging trap 7
 S2#debug ip icmp
+```
